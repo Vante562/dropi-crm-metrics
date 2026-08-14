@@ -1,0 +1,27 @@
+# Dependencias
+node_modules/
+
+# Base de datos SQLite
+backend/data/
+*.db
+*.db-wal
+*.db-shm
+
+# Variables de entorno
+.env
+backend/.env
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# PM2
+.pm2/
+
+# Data local
+data/
